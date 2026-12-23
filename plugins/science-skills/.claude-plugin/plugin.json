@@ -1,0 +1,13 @@
+{
+  "name": "science-skills",
+  "displayName": "Mempengy Science Skills",
+  "description": "Skills for scientific work",
+  "version": "0.3.2",
+  "author": {
+    "name": "Mempengy",
+    "url": "https://github.com/mempengy"
+  },
+  "repository": "https://github.com/mempengy/mempengy-science-skills",
+  "license": "MIT",
+  "keywords": ["science", "research"]
+}

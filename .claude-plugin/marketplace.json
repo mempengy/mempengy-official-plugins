@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "mempengy-official-plugins",
+  "description": "Mempengy Work official plugins marketplace",
+  "owner": {
+    "name": "Mempengy",
+    "url": "https://github.com/mempengy"
+  },
+  "plugins": [
+    {
+      "name": "science-skills",
+      "displayName": "Mempengy Science Skills",
+      "source": "./plugins/science-skills",
+      "description": "Skills for scientific work",
+      "category": "science",
+      "license": "MIT",
+      "keywords": ["science", "research"]
+    }
+  ]
+}

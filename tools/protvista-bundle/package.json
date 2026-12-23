@@ -1,0 +1,14 @@
+{
+  "name": "protvista-bundle",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild entry.js --bundle --format=iife --minify --ignore-annotations --legal-comments=eof --define:process.env.NODE_ENV='\"production\"' --outfile=../../plugins/science-skills/skills/show-protein-features/assets/protvista.bundle.js"
+  },
+  "dependencies": {
+    "protvista-uniprot": "5.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "molstar-bundle",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node vendor.js"
+  },
+  "dependencies": {
+    "molstar": "5.14.0"
+  }
+}
